@@ -5,6 +5,7 @@ import { Instagram, Menu,X} from "lucide-react"
 import Image from "next/image"
 import Link from "next/link"
 import { useState } from "react"
+import InstagramFloatingButton from "./InstagramFloatingButton"
 
 
 
@@ -51,7 +52,7 @@ const closeMobileMenu = () => {
               <p className="font-serif text-sm text-[#f8d2c6]">Cretty Degel - Chef Profesional</p>
             </div>
 
-            <div className="mr-50 hidden space-x-8   md:flex">
+            <div className="mr-50 hidden space-x-8 ml-72  md:flex">
               <Link href="#about" className="font-serif text-white transition-all duration-300 hover:text-[#f8d2c6]">
                 Acerca de
               </Link>
@@ -66,15 +67,9 @@ const closeMobileMenu = () => {
               </Link>
             </div>
 
-            <div className="flex items-center space-x-4">
-              <Link
-                href="https://www.instagram.com/delamimapty/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="rounded-full p-2 text-white transition-all duration-300 hover:bg-white/20 hover:text-[#f8d2c6]"
-              >
-                <Instagram className="h-5 w-5" />
-              </Link>
+            <div className="flex items-center">
+             
+              <InstagramFloatingButton></InstagramFloatingButton>
               <button onClick={toggleMobileMenu} className="md:hidden ">
                 <Menu  className="h-6 w-6 text-white" />
               </button>
@@ -171,7 +166,7 @@ const closeMobileMenu = () => {
             <p className="mx-auto mt-6 max-w-2xl font-serif text-lg text-white/90 md:text-xl leading-relaxed">
               Soy Cretty Degel, Química Tecnóloga en Alimentos y Profesional en Artes Culinarias. Con más de 20 años de experiencia desarrollando productos para grandes cadenas y asesorando restaurantes, transformo cada evento en una experiencia gastronómica memorable.
             </p>
-
+           
             <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
               <Link
                 href="#services"

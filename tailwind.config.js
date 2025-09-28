@@ -10,9 +10,18 @@ module.exports = {
       backgroundImage: {
         heroPattern: "url('/areperamovil.jpg')",
       },
+      keyframes: {
+        float: {
+          '0%, 100%': { transform: 'translateY(0)' },
+          '50%': { transform: 'translateY(-10px)' },
+        },
+      },
+      animation: {
+        float: 'float 3s ease-in-out infinite',
+      },
     },
   },
   plugins: [
-    require('tailwindcss-motion')
+    require('tailwindcss-motion') // si no lo usas realmente, puedes quitarlo
   ],
 }

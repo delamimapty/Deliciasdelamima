@@ -4,9 +4,13 @@
 import ScrollAnimation from "./scroll-animation"
 //import Testimonio from "./testimonio"
 import Image from "next/image"; 
+import { useState } from "react";
 
 
 export default function GallerySection() {
+
+
+  const [selectedImage, setSelectedImage] = useState<string | null>(null);
  /* const testimonials = [
     {
       name: "María González",
@@ -56,148 +60,53 @@ export default function GallerySection() {
 
           {/* Gallery Grid */}
           <div className="grid md:grid-cols-3 gap-6 mb-20">
-            <div className="rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
-              <Image
-                width={1600}
-                height={256}
-                src="/carne.jpg"
-                alt="Plato gourmet elegante"
-                className="w-full h-64 object-cover"
-              />
-            </div>
-            <div className="rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
-              <Image
-               width={1600}
-                height={256}
-                src="/1000933790.jpg"
-                alt="Mesa de buffet elegante"
-                className="w-full h-64 object-cover"
-              />
-            </div>
-            <div className="rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
-              <Image
-               width={1600}
-                height={256}
-                src="/1000932533.jpg"
-                alt="Presentación de postres"
-                className="w-full h-64 object-cover"
-              />
-            </div>
-            <div className="rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
-              <Image
-               width={1600}
-                height={256}
-                src="/1000943407.jpg"
-                alt="Evento de catering"
-                className="w-full h-64 object-cover"
-              />
-            </div>
-            <div className="rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
-              <Image
-               width={1600}
-                height={256}
-                src="/1000937852.jpg"
-                alt="Preparación en cocina"
-                className="w-full h-64 object-cover"
-              />
-            </div>
-            <div className="rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
-              <Image
-                width={1600}
-                height={256}
-                src="/1000947664.jpg"
-                alt="Platos artesanales"
-                className="w-full h-64 object-cover"
-              />
-            </div>
+                {Array.from({ length: 52 }, (_, i) => {
+                const num = i + 2;
+                let ext = '';
+                if (num === 7) return null
+                if (num >= 2 && num <= 13) ext = 'png';
+                else if (num === 14) ext = 'jpeg';
+                else if (num >= 15 && num <= 20) ext = 'jpg';
+                else if (num === 21) ext = 'png';
+                else if (num >= 22 && num <= 26) ext = 'jpg';
+                else if (num >= 27 && num <= 33) ext = 'jpeg';
+                else if (num >= 34 && num <= 50) ext = 'png';
+                else if (num >= 51 && num <= 53) ext = 'jpg';
+
+                const src = `/images/${num}.${ext}`;
+
+                return (
+                  <div
+                    key={num}
+                    className="rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 cursor-pointer"
+                    onClick={() => setSelectedImage(src)}
+                  >
+                    <Image
+                      width={1600}
+                      height={256}
+                      src={src}
+                      alt={`Imagen número ${num}`}
+                      className="w-full h-120 object-cover"
+                      style={{ objectPosition: 'center bottom' }}
+                    />
+                  </div>
+                );
+})}
+        
+            
+            
            
-            <div className="rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
-              <Image
-               width={1600}
-                height={256}
-                src="/Rellenosfi.png"
-                alt="Presentación de postres"
-                className="w-full h-64 object-cover"
-              />
-            </div>
+           
             <div className="rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
               <Image
                width={1600}
                 height={256}
                 src="/Familia.png"
                 alt="Evento de catering"
-                className="w-full h-64 object-cover"
+                className="w-full h-90 object-cover"
               />
             </div>
-            <div className="rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
-              <Image
-               width={1600}
-                height={300}
-                src="/picante.png"
-                alt="Preparación en cocina"
-                className="w-100% h-64 object-cover"
-                
-              />
-            </div>
-            <div className="rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
-              <Image
-               width={1600}
-                height={256}
-                src="/ambiente.png"
-                alt="Platos artesanales"
-                className="w-full h-64 object-cover"
-                   style={{ objectPosition: '50% 70%' }}  // Alinea la imagen al fondo
-              />
-            </div>
-             <div className="rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
-              <Image
-               width={1600}
-                height={256}
-                src="/picodegallo.png"
-                alt="Platos artesanales"
-                className="w-full h-64 object-cover"
-              />
-            </div>
-             <div className="rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
-              <Image
-               width={1600}
-                height={256}
-                src="/ambiente2.png"
-                alt="Platos artesanales"
-                className="w-full h-64 object-cover"
-                style={{ objectPosition: '50% 70%' }}
-              />
-            </div>
-             <div className="rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
-              <Image
-               width={1600}
-                height={256}
-                src="/salsadeajo.png"
-                alt="Platos artesanales"
-                className="w-full h-64 object-cover"
-                
-              />
-            </div>
-            <div className="rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
-              <Image
-               width={1600}
-                height={256}
-                src="/menu1.jpg"
-                alt="Platos artesanales"
-                className="w-full h-64 object-cover"
-                style={{ objectPosition: '70% 50%' }}
-              />
-            </div>
-            <div className="rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
-              <Image
-               width={1600}
-                height={256}
-                src="/menu2.jpg"
-                alt="Platos artesanales"
-                className="w-full h-64 object-cover"
-                style={{ objectPosition: '70% 50%' }}
-              />
-            </div>
+           
            
           </div>
           
@@ -209,6 +118,26 @@ export default function GallerySection() {
         </div>
       </section>
 
+      {selectedImage && (
+          <div
+            className="fixed inset-0 z-50 flex items-center justify-center bg-black/80"
+            onClick={() => setSelectedImage(null)}
+          >
+            <div className="max-w-7xl w-full px-4 " onClick={(e) => e.stopPropagation()}>
+              <Image
+                src={selectedImage}
+                alt="Imagen ampliada"
+                width={2000}
+                height={900}
+                className="w-full h-250 rounded-lg shadow-2xl object-contain"
+              />
+            </div>
+          </div>
+        )}
+
     </ScrollAnimation>
+
+
+
   )
 }

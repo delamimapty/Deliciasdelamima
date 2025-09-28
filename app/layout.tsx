@@ -25,8 +25,7 @@ export default function RootLayout({children,}: Readonly<{children: React.ReactN
     <html lang="en">
     
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
+        className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
         {children}
       </body>
     </html>

@@ -24,40 +24,50 @@ export default function AboutSection() {
           <div className="grid lg:grid-cols-2 gap-12 items-center mb-20">
             <div className="space-y-6">
               <h3 className="font-serif text-2xl font-semibold text-gray-800">
-                Mi Historia
+                Mi Preparacion
               </h3>
               <p className="text-gray-600 leading-relaxed">
-                Soy Cretty Degel, Química Tecnóloga en Alimentos y Profesional
-                en Artes Culinarias, con especialidad en Formulación de
-                Embutidos y Productos Cárnicos. Mi trayectoria profesional
-                incluye el desarrollo de productos para grandes cadenas como
-                McDonald&apos;s, Subway, Pizza Hut, Domino&apos;s Pizza y muchas más.
+                🎓 Químico Tecnólogo en Alimentos, formada en el Instituto Universitario de Tecnología de Yaracuy (Venezuela).<br /> <br />
+                🎓 Profesional en Artes Culinarias, egresada del Centro de Capacitación Profesional de Alta Cocina (CCPAC, Venezuela).<br />  <br />
+                🎓 Especialista en fabricación de embutidos (Herstellung von Wurstwaren) en Giulini Gesellschaft, Alemania. <br /> <br />
+
+                Donde he perfeccionado técnicas de producción y calidad bajo estándares internacionales. 
+
+                Mi formación combina la ciencia de los alimentos con la pasión por la alta cocina, lo que me permite crear productos innovadores, seguros y con un sello único de excelencia. 
               </p>
+              <h3 className="font-serif text-2xl font-semibold text-gray-800">
+                Trayectoria Profesional 
+              </h3>
               <p className="text-gray-600 leading-relaxed">
-                &quot;Delicias de la Mima&quot; nació en 2004 como una idea
-                familiar, elaborando caterings para pequeños eventos. El nombre
-                surge en honor a mi madre, a quien su primer nieto llamaba
-                &quot;Mima&quot; desde muy pequeño. Ella es mi inspiración en
-                todo este proyecto. Después de años de crecimiento gradual,
-                decidimos dejar atrás otros proyectos profesionales para
-                dedicarnos completamente a este sueño.
+                Mi carrera ha estado marcada por la innovación y el desarrollo de productos a gran escala para la industria alimentaria. Tuve el privilegio de liderar proyectos de alto impacto, desde la formulación de embutidos hasta la creación de menús y procesos completos para restaurantes y marcas internacionales. <br /><br />
+
+                En Productos alimentos Cook & Chill (Venezuela) fui Jefe de Planta y Desarrolladora de Nuevos Productos, donde participé en más de 6 desarrollos para McDonalds, incluyendo la icónica Salsa Big Mac, certificada internacionalmente por ser producto CORE de la marca. Además, participé como empresa en proyectos para Subway, Burger King, Domino&apos;s Pizza, Pizza Hut, Papa John&apos;s, Wendy&apos;s, Oh Lala, Quiznos y otras cadenas globales.<br /> <br />
+
+                Mi experiencia también abarca la dirección de planta de producción de embutidos en Industrias Alimenticias El Pao (Venezuela), el desarrollo de planta de procesos y recetas de chocolates grageados en Noceti (Panamá), además de Gerenciar en el área de Calidad e innovación en Solistmo Market Place & Bar y Solistmo Grab & Go (Panamá), diseñando el menú completo desde la receta, costos, procedimientos, entrenamiento al personal, hasta la ejecución en planta, distribución y seguimiento en tiendas. <br /><br />
+
+                Hoy, también realizo asesorias a restaurantes en el diseño de productos, menus, control de costos, lista de proveedores confiables, optimización de procesos y capacitación de personal, ayudándolos a alcanzar eficiencia, calidad y diferenciación en el mercado gastronómico. <br />
               </p>
+              <h3 className="font-serif text-2xl font-semibold text-gray-800">
+                ✨ Delicias de la Mima  
+              </h3>
               <p className="text-gray-600 leading-relaxed">
-                Me describo como una persona entregada, responsable,
-                disciplinada, ordenada, apasionada, puntual y exigente. Mi
-                motivación es poder poner en práctica todos mis conocimientos y
-                experiencias adquiridas, creando experiencias culinarias que
-                perduren en el corazón de nuestros clientes.
+               Nació en 2004 como un sueño familiar que empezó a preparar caterings para pequeños eventos. Su nombre honra a mi madre, a quien su primer nieto le llamaba con ternura “Mima”, y que hoy sigue siendo mi mayor fuente de inspiración. 
+
+                Con los años, ese sueño creció paso a paso hasta convertirse en un proyecto de vida al que decidimos dedicarnos por completo, llevando a cada plato la pasión, el conocimiento y la disciplina adquiridas durante mi trayectoria profesional. 
+
+                Me considero una persona entregada, apasionada y exigente con la calidad, porque creo que la cocina no solo alimenta, sino que también crea recuerdos y emociones que perduran en el corazón de quienes nos eligen. 
+
+                Agradezco profundamente el apoyo a mi maestro, el CEO Abraham Telembi Pérez, quien ha sido un pilar fundamental en mi camino profesional. 
               </p>
             </div>
             <div className="relative">
-              <div className="rounded-2xl overflow-hidden shadow-2xl">
+              <div className="rounded-2xl overflow-hidden shadow-2xl ">
                 <Image
                   src="/Cretty-3.jpg"
                   alt="Cretty en su cocina"
                   width={1600}
                   height={800}
-                  className="w-full h-120 object-cover"
+                  className="w-full h-300 object-cover"
                     style={{ objectPosition: '50% 20%' }}
                   
                 />
