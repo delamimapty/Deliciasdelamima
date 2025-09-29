@@ -1,7 +1,7 @@
 'use client'
 //import { Fullscreen } from "lucide-react";
 //import { Star, Quote } from "lucide-react"
-import ScrollAnimation from "./scroll-animation"
+
 //import Testimonio from "./testimonio"
 import Image from "next/image"; 
 import { useState } from "react";
@@ -34,7 +34,7 @@ export default function GallerySection() {
 
   return (
 
-  <ScrollAnimation>
+
       <section id="gallery" className="py-20 bg-gradient-to-b from-white to-[#f8d2c6]/20">
         <div className="container mx-auto px-6 lg:px-12">
           {/* Header */}
@@ -59,7 +59,7 @@ export default function GallerySection() {
           </div>
 
           {/* Gallery Grid */}
-          <div className="grid md:grid-cols-3 gap-6 mb-20">
+           <div className="grid md:grid-cols-3 gap-6 mb-20">
                 {Array.from({ length: 52 }, (_, i) => {
                 const num = i + 2;
                 let ext = '';
@@ -78,34 +78,28 @@ export default function GallerySection() {
                 return (
                   <div
                     key={num}
-                    className="rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 cursor-pointer"
+                    className="rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 cursor-pointer relative w-full h-[500px] sm:h-[350px] "
                     onClick={() => setSelectedImage(src)}
                   >
                     <Image
-                      width={1600}
-                      height={256}
                       src={src}
                       alt={`Imagen número ${num}`}
-                      className="w-full h-120 object-cover"
-                      style={{ objectPosition: 'center bottom' }}
+                      fill
+                      className="object-cover object-center"
+                      
+
                     />
                   </div>
                 );
-})}
-        
-            
-            
-           
-           
-            <div className="rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
-              <Image
-               width={1600}
-                height={256}
-                src="/Familia.png"
-                alt="Evento de catering"
-                className="w-full h-90 object-cover"
-              />
-            </div>
+                })}   
+              <div className="rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 w-full h-[300px] relative sm:h-[350px] ">
+                <Image
+                  fill
+                  src="/Familia.png"
+                  alt="Evento de catering"
+                  className="object-cover"
+                />
+              </div>
            
            
           </div>
@@ -116,9 +110,8 @@ export default function GallerySection() {
           {/* Testimonials */}
            {/* <Testimonio/> */}
         </div>
-      </section>
 
-      {selectedImage && (
+         {selectedImage && (
           <div
             className="fixed inset-0 z-50 flex items-center justify-center bg-black/80"
             onClick={() => setSelectedImage(null)}
@@ -129,13 +122,16 @@ export default function GallerySection() {
                 alt="Imagen ampliada"
                 width={2000}
                 height={900}
-                className="w-full h-250 rounded-lg shadow-2xl object-contain"
+                className="w-full max-h-[80vh] rounded-lg shadow-2xl object-contain"
               />
             </div>
           </div>
         )}
+      </section>
 
-    </ScrollAnimation>
+     
+
+ 
 
 
 
